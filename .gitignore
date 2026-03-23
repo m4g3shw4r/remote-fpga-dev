@@ -1,0 +1,35 @@
+# SSH keys and credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+id_ed25519.pub
+authorized_keys
+known_hosts
+.env
+.env.*
+
+# Vivado/Vitis generated files
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.jou
+*.log
+vivado_*.backup.*
+*.xpr
+*.bit
+*.ltx
+*.mmi
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
